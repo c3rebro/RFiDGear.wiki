@@ -24,6 +24,7 @@ Note: All manual actions can be added to a batch process as well.
 + create / delete single application
 + create / delete single file
 + key changeover for picc and/or application if allowed
++ read / write data to files
 # #
 
 ### Requirements:
