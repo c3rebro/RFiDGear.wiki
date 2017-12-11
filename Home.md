@@ -7,7 +7,7 @@ The RFiDGear Application should be used to program rfid tags. It will hopefully 
 
 Note: All manual actions can be added to a batch process as well.
 
-**Mifare Classic:
+**Mifare Classic:**
 
 + Read DataBlock 0 to 3
 + Write DataBlock 0 to 3
@@ -16,7 +16,7 @@ Note: All manual actions can be added to a batch process as well.
       * change Key B
       * change Access Bits
 
-**Mifare Desfire, EV1, EV2:
+**Mifare Desfire, EV1, EV2:**
 
 + Format entire Card (PICC known, or not set)
    + delete all found apps
