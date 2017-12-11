@@ -7,7 +7,7 @@ The RFiDGear Application should be used to program rfid tags. It will hopefully 
 
 Note: All manual actions can be added to a batch process as well.
 
-Mifare Classic:
+**Mifare Classic:
 
 + Read DataBlock 0 to 3
 + Write DataBlock 0 to 3
@@ -16,7 +16,7 @@ Mifare Classic:
       * change Key B
       * change Access Bits
 
-Mifare Desfire, EV1, EV2:
+**Mifare Desfire, EV1, EV2:
 
 + Format entire Card (PICC known, or not set)
    + delete all found apps
@@ -26,7 +26,14 @@ Mifare Desfire, EV1, EV2:
 + key changeover for picc and/or application if allowed
 # #
 
-### Requirements
+### Requirements:
+
+* Microsoft Windows 7 32/64bit (or later)
+* .NET Framework 4.5.2 (or later - included)
+* LibLogicalAccess 1.87 (or later - included)
+* a tested PCSC compatibile Reader:
+   + Omnikey 5321 
+   + Sciel SCL3711
 
 
 # Getting Started #
