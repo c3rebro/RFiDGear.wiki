@@ -1,7 +1,7 @@
 # Welcome to the RFiDGear Project! #
 
 <br/>
-The RFiDGear Application should be used to program rfid tags. It will hopefully provide features for all mifare tags and maybe others in future releases. Please have a closer look to see how far i've got.
+RFiDGear's intention is to program rfid tags. It will hopefully provide features for all mifare tags and maybe others in future releases. Please have a closer look to see how far i've got.
 
 # Features #
 
