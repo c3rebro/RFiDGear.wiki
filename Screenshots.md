@@ -12,4 +12,4 @@
 
 # Data Explorer #
 
-![](http://rfidgear.hyperstack.de/mfClassicCreateTaskDataExplorer.jpg.jpg)
+![](http://rfidgear.hyperstack.de/mfClassicCreateTaskDataExplorer.jpg)
