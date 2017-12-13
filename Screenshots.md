@@ -4,7 +4,7 @@
 
 # Main Window with some Sample Mifare Desfire Tasks #
 
-![](http://rfidgear.hyperstack.de/mfDesfireSuccess.jpg)
+
 
 # Creating a Mifare Desfire Task #
 
