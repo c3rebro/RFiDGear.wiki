@@ -13,3 +13,7 @@
 # Data Explorer #
 
 ![](http://rfidgear.hyperstack.de/mfClassicCreateTaskDataExplorer.jpg)
+
+# Quick Check Feature on a Mifare Desfire #
+
+![](http://rfidgear.hyperstack.de/quickCheckDesfireExample.jpg)
