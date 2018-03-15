@@ -1,3 +1,7 @@
+* General
+   * Distiguish between different Card Types (Mifare)
+   * QuickCheck Feature - Read current Configuration
+
 * Mifare Classic 1K, 2K and 4K
    * Read DataBlocks 
    * Write DataBlocks
