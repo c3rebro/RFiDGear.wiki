@@ -30,4 +30,5 @@ After you Created a Task it could be applied to the Chip using one of the follow
 <br/><b>What it does </b><ul><li>Executes all Tasks in the Task List every Time a new Chip was recognized.</li></ul><br/><b>What it needs: </b><br/><ul><li>Presence of a matching Chip on a supported Reader</li><li>Chip was recognized by Pressing "Ctrl+R" or selcting <em>"Programming" -> "Read Chip Public"</em></li></ul>
 
 </details><br/>
+
 ![](http://rfidgear.hyperstack.de/chm_en/Content/MainScreenMenu_PerformTask.png)
