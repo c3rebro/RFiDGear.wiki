@@ -1,7 +1,12 @@
-* Mifare Classic
-   * Read Write DataBlocks and Sector Trailer
+* Mifare Classic 1K, 2K and 4K
+   * Read DataBlocks 
+   * Write DataBlocks
+   * Change Keys and Sector Trailer
 
 * Mifare DESFire, DESFireEV1, DESFireEV2:
    * Format Card
-      * Remove all APP IDs
-   * Remove Single APP
+      * Remove all APP IDs and free used Memory
+   * Remove and Create App
+   * Remove and Create File
+   * Change App Keys
+   * Read and Write Data to/from existing Files
