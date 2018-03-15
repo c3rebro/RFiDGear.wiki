@@ -8,7 +8,9 @@ There are several ways to apply read/modify/write actions to your rfid/nfc chips
 After you Created a Task it could be applied to the Chip using one of the following Menu Options:
 
 <details>
-<summary><b></b></summary>
+<summary><b>Run all Tasks Once on Selected Chip</b></summary>
+<br/>Executes all Tasks in the Task List on the Chip you have currently Highlighted on the Left<br/>
+
 </details>
 
 ![](http://rfidgear.hyperstack.de/chm_en/Content/MainScreenMenu_PerformTask.png)
