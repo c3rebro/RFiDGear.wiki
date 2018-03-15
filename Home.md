@@ -7,25 +7,22 @@ RFiDGear's intention is to program rfid tags. It will hopefully provide features
 
 Note: All manual actions can be added to a batch process as well.
 
-**Mifare Classic:**
+* General
+   * Distiguish between different Card Types (Mifare)
+   * QuickCheck Feature - Read current Configuration
 
-+ Read DataBlock 0 to 3
-+ Write DataBlock 0 to 3
-   + DataBlock 3 contains the SectorTrailer therefore writing to Data Block3 means:
-      * change Key A
-      * change Key B
-      * change Access Bits
+* Mifare Classic 1K, 2K and 4K
+   * Read DataBlocks 
+   * Write DataBlocks
+   * Change Keys and Sector Trailer
 
-**Mifare Desfire, EV1, EV2:**
-
-+ Format entire Card (PICC known, or not set)
-   + delete all found apps
-   + free used memory
-+ create / delete single application
-+ create / delete single file
-+ key changeover for picc and/or application if allowed
-+ read / write data to files
-# #
+* Mifare DESFire, DESFireEV1, DESFireEV2:
+   * Format Card
+      * Remove all APP IDs and free used Memory
+   * Remove and Create App
+   * Remove and Create File
+   * Change App Keys
+   * Read and Write Data to/from existing Files
 
 ### Requirements:
 
