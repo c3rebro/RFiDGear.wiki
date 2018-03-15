@@ -9,8 +9,8 @@ After you Created a Task it could be applied to the Chip using one of the follow
 
 <details>
 <summary><b>Run all Tasks Once on Selected Chip</b></summary>
-<br/>Executes all Tasks in the Task List on the Chip you have currently Highlighted on the Left<br/>
+<br/><b>What it does </b><ul><li>Executes all Tasks in the Task List on the Chip you have currently Highlighted on the Left</li></ul><br/><b>What it needs: </b><br/><ul><li>Presence of a matching Chip on a supported Reader</li><li>Chip was recognized by Pressing "Ctrl+R" or selcting <em>"Programming" -> "Read Chip Public"</em></li></ul>
 
-</details>
+</details><br/>
 
 ![](http://rfidgear.hyperstack.de/chm_en/Content/MainScreenMenu_PerformTask.png)
