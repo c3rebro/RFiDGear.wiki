@@ -19,7 +19,7 @@ You have 3 different Choices:
 <summary><b>Read Data</b></summary> 
 <br/>Specify a Sector Number you would like to Read from along with the correct Key to use. Depending on the Security Options applied to the Card you Could Perform a Read operation by using Key A OR Key B OR without Authentication at all. The Software will automatically detect the correct Authentication procedure depending on the information you supplied.
 
-![](http://rfidgear.hyperstack.de/chm_en/Content/MFClassicDialog_ReadDataTask.png)
+![](http://rfidgear.hyperstack.de/chm_en/Content/MFClassicDialog_ReadDataTask2.png)
 
 </details>
 
@@ -27,7 +27,7 @@ You have 3 different Choices:
 <summary><b>Write Data</b></summary> 
 <br/>Specify a Sector Number you would like to Write to along with the correct Key to use. Depending on the Security Options applied to the Card you Could Perform a Write operation by using Key A OR Key B. The Software will automatically detect the correct Authentication procedure depending on the information you supplied.
 
-![](http://rfidgear.hyperstack.de/chm_en/Content/MFClassicDialog_WriteDataTask.png)
+![](http://rfidgear.hyperstack.de/chm_en/Content/MFClassicDialog_WriteDataTask2.png)
 
 </details>
 
