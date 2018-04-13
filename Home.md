@@ -1,7 +1,49 @@
 # Welcome to the RFiDGear Project! #
 
+<details>
+           <summary>Klicken um auf Deutsch weiter zu lesen</summary>
+
+# Willkommen auf der RFiDGear Projekthomepage #
+
+RFiD Karten Kodieren leicht gemacht mit RFiDGear. Verwenden Sie RFiDGear um Kodierungsaufgaben an zu legen und die Erstkodierung von Karten zu automatisieren.
+
+Zweck von RFiDGear ist auch die Untersuchung von RFiD Chips.
+
+# Funktionen #
+
+* Allgemein
+   * Unterscheidung zwischen Verschiedenen Kartentypen (Mifare)
+   * Schnellprüfung - So viele Informationen über die interne Struktur der Karte wie möglich erfassen.
+
+* Mifare Klassik 1K, 2K and 4K
+   * Datenblöcke lesen und Schreiben 
+   * MAD (Mifare Application Direcory) Struktur anlegen und verwalten
+   * Schlüssel und Zugriffsrechte bearbeiten und ändern
+
+* Mifare DESFire, DESFireEV1, DESFireEV2:
+   * Karten Formatieren
+      * Vorhandene Applikationen löschen und Speicherplatz freigeben
+   * Applikationen anlagen und entfernen
+   * Dateien anlegen und entfernen
+   * Applikationsschlüssel ändern
+   * Daten mithilfe des integrierten Dateneditors lesen und schreiben
+
+# #
+
+### Vorraussetzungen
+
+* .NET Framework 4.5.2 oder höher ([download](https://www.microsoft.com/en-us/download/details.aspx?id=42642) - im Bundle integriert ) 
+
+# Einstieg #
+
+Bitte gehen Sie die eizelnen Punkte auf der rechten Seite Schritt für Schritt durch um die vollständige Einrichtung zu erlernen.
+
+***
+
+</details>
+
 <br/>
-RFiDGear's intention is to program rfid tags. It will hopefully provide features for all mifare tags and maybe others in future releases. Please have a closer look to see how far i've got.
+RFiDGear's intention is to program / encode rfid tags. It will hopefully provide features for encoding all available mifare tags and maybe other rfid tags in future releases.
 
 # Features #
 
@@ -12,9 +54,9 @@ Note: All manual actions can be added to a batch process as well.
    * QuickCheck Feature - Read current Configuration
 
 * Mifare Classic 1K, 2K and 4K
-   * Read DataBlocks 
-   * Write DataBlocks
-   * Change Keys and Sector Trailer
+   * Read and Write DataBlocks with integrated Data Editor
+   * Create and Modify MAD (Mifare Application Directory) Structure
+   * Change Keys and Sector Trailer with integrated Access Bits Editor
 
 * Mifare DESFire, DESFireEV1, DESFireEV2:
    * Format Card
@@ -22,7 +64,7 @@ Note: All manual actions can be added to a batch process as well.
    * Remove and Create App
    * Remove and Create File
    * Change App Keys
-   * Read and Write Data to/from existing Files
+   * Read and Write Data with integrated Data Editor
 
 ### Requirements:
 
