@@ -11,7 +11,7 @@ There are two different ways to perform read or write operations to a chip.
    + The Task has to be created with an Index number so it could be executed it the right order
 + Apply a single Operation for only a few iterations or Debugging purposes
 
-![](http://rfidgear.hyperstack.de/chm_en/Content/MFClassicDialog_SelectTas.png)
+![](http://rfidgear.hyperstack.de/chm_en/Content/MFClassicDialog_SelectTask.png)
 
 You have 3 different Choices:
 
