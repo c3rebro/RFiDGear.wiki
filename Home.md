@@ -12,8 +12,8 @@ Zweck von RFiDGear ist auch die Untersuchung von RFiD Chips.
 # Funktionen #
 
 * Allgemein
-   * Unterscheidung zwischen Verschiedenen Kartentypen (Mifare)
-   * Schnellprüfung - So viele Informationen über die interne Struktur der Karte wie möglich erfassen.
+   * Unterscheidung zwischen verschiedenen Kartentypen (Mifare)
+   * Schnellprüfung - So viele Informationen über die interne Struktur der Karte wie möglich erfahren.
 
 * Mifare Klassik 1K, 2K and 4K
    * Datenblöcke lesen und Schreiben 
