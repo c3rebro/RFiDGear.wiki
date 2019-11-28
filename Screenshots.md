@@ -1,19 +1,19 @@
 # Main Window with some Sample Mifare Classic Tasks #
 
-![](http://rfidgear.hyperstack.de/mfClassicFailing.jpg)
+![](https://hyperstack.de/rfidgear/mfClassicFailing.jpg)
 
 # Main Window with some Sample Mifare Desfire Tasks #
 
-![](http://rfidgear.hyperstack.de/mfDesfireSuccess1.jpg)
+![](https://hyperstack.de/rfidgear/mfDesfireSuccess1.jpg)
 
 # Creating a Mifare Desfire Task #
 
-![](http://rfidgear.hyperstack.de/mfDesfireCreateTaskDropDown.jpg)
+![](https://hyperstack.de/rfidgear/mfDesfireCreateTaskDropDown.jpg)
 
 # Data Explorer #
 
-![](http://rfidgear.hyperstack.de/mfClassicCreateTaskDataExplorer.jpg)
+![](https://hyperstack.de/rfidgear/mfClassicCreateTaskDataExplorer.jpg)
 
 # Quick Check Feature on a Mifare Desfire #
 
-![](http://rfidgear.hyperstack.de/quickCheckDesfireExample.jpg)
+![](https://hyperstack.de/rfidgear/quickCheckDesfireExample.jpg)
