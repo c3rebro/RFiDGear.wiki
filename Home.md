@@ -52,6 +52,12 @@ Note: All manual actions can be added to a batch process as well.
 * General
    * Distiguish between different Card Types (Mifare)
    * QuickCheck Feature - Read current Configuration
+   * Logic function - Create a variable and use it as execute condition for another task.
+       * Possible logic checks are:
+       * AND, OR, NAND, NOT, NOR - all associated tasks must have the desired execute condition
+       * Count - the count of associated tasks must met the <, <=, =, => or > operator
+       * Compare - the value specified must met the added variable by the specified operator <, <=, =, => or >
+   * Report function - Fill out PDF-Forms depending on the specified task-results
 
 * Mifare Classic 1K, 2K and 4K
    * Read and Write DataBlocks with integrated Data Editor
