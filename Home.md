@@ -3,24 +3,35 @@
 ![mfDesfireSuccess](https://messgeraetetechnik-hansen.de/rfidgear/rfidgear_loaded_tasks.jpg)
 
 <br/>
-RFiDGear's intention is to program / encode rfid tags. It will hopefully provide features for encoding all available mifare tags and maybe other rfid tags in future releases.
+RFiDGear is a rfid encoding application to encode rfid tags. In the following explanation all kind of contactless rfid devices are called "chips". The goal is to create executable "tasks" that can handle different types of data manipulation on a chip as well as non-chip related tasks (like filling pdf form-fields).
 
-# Features #
+Each of these tasks has:
+
+   - a user selected textual description what it does
+   - a number to define its position and execution order
+   - an execute result like for example "no error"
+   - an execute condition which references a previously executed task (optional)
+
+# Features and Task-Types#
 
 Note: All manual actions can be added to a batch process as well.
 
-* General
-   * Distiguish between different Card Types (Mifare)
-   * QuickCheck Feature - Read current Configuration
+* General Feature
+   * QuickCheck Feature - Read current chip configuration (e.g. KeySettings on a Desfire)
+* General RFID-Task
+   * Check Card Type
+   * Check UID
+* General NON-RFID-Task
    * Logic function - Create a variable and use it as execute condition for another task.
-       * Possible logic checks are:
+     Possible logic checks are:
        * AND, OR, NAND, NOT, NOR - all associated tasks must have the desired execute condition
        * Count - the count of associated tasks must met the <, <=, =, => or > operator
        * Compare - the value specified must met the added variable by the specified operator <, <=, =, => or >
-   * Report function - Fill out PDF-Forms depending on the specified task-results
+   * Report function - Fill out PDF-Formfields depending on the specified task-results
 
 * Mifare Classic 1K, 2K and 4K
    * Read and Write DataBlocks with integrated Data Editor
+   * Check if a sector is in Transport Configuration
    * Create and Modify MAD (Mifare Application Directory) Structure
    * Change Keys and Sector Trailer with integrated Access Bits Editor
 
